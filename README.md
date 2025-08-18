@@ -7,7 +7,7 @@ The game was built as a learning project to apply OOP principles such as classes
 
 🎮 Gameplay Features
 
-3 Levels of Alien Invaders
+3 Levels of Alien Invaders (Use of Inheritance)
 
 Alpha
 
@@ -53,4 +53,4 @@ C++ (Core language)
 
 OOP Concepts (Encapsulation, Inheritance, Polymorphism, Abstraction)
 
-Graphics/Rendering: (Update this → did you use SFML, SDL, or ASCII console graphics?)
+Graphics/Rendering: (SGML)
